@@ -28,6 +28,8 @@ import autopulseVideo from '../assets/autopulse_video.mp4';
 import adminVideo from '../assets/Screen Recording 2026-01-24 232258.mp4';
 import websiteVideo from '../assets/Screen Recording 2026-01-24 231929.mp4';
 import stamptVideo from '../assets/stampt_demo.mp4';
+import scoutAdminVideo from '../assets/WhatsApp Video 2026-12-12 at 1.05.36 AM (1).mp4';
+import foodieVideo from '../assets/20261211-1951-00.8934002.mp4';
 
 // Import Images
 import autopulseImg from '../assets/autopulse.png';
@@ -69,6 +71,7 @@ export const ALL_PROJECTS = [
     id: 'autopulse',
     isFeatured: true,
     title: 'AutoPulse — Vehicle Care Platform',
+    subtitle: 'Mobile App · Full Stack Project',
     badge: 'MOBILE APP',
     category: 'Mobile App',
     deviceType: 'mobile',
@@ -80,6 +83,22 @@ export const ALL_PROJECTS = [
     backendGithubLink: 'https://github.com/noman-ali24/sign-in-sigup-Backend',
     description:
       'A production-grade mobile app for vehicle servicing and customer management with secure JWT authentication, real-time booking, and end-to-end REST APIs.',
+    longDescription: [
+      'AutoPulse is a production-grade mobile application built for vehicle servicing and customer management, featuring secure authentication and real-time service booking.',
+      'It connects vehicle owners with service workflows through a React Native TypeScript frontend and a dedicated Node.js, Express, and MongoDB backend with end-to-end REST APIs.',
+    ],
+    features: [
+      'Secure JWT-based user sign-up, login, and authentication flows',
+      'Real-time vehicle service booking and status management',
+      'Customer and vehicle profile management',
+      'Redux state management across mobile screens',
+      'End-to-end REST API integration with Node.js and Express',
+      'MongoDB database persistence for users, vehicles, and bookings',
+    ],
+    role: 'React Native Full Stack Developer',
+    roleDescription:
+      'Responsible for designing and building both the React Native TypeScript mobile application and the Node.js, Express, and MongoDB backend APIs, implementing JWT authentication, Redux state management, and responsive mobile UI.',
+    projectType: 'Full Stack Portfolio Project',
   },
   {
     id: 'stampt',
@@ -124,9 +143,106 @@ export const ALL_PROJECTS = [
     sourceCode: 'Private — Company-owned',
   },
   {
+    id: 'scout-admin-panel',
+    isFeatured: true,
+    isPrivate: true,
+    title: 'Scout Admin Panel — Stampt Management Dashboard',
+    subtitle: 'Web App · Professional / Company Project',
+    badge: 'WEB APP',
+    category: 'Web App',
+    deviceType: 'web',
+    domain: 'scout.stampt.app',
+    imageType: 'video',
+    video: scoutAdminVideo,
+    skills: [
+      'React.js',
+      'TypeScript',
+      'Material UI (MUI)',
+      'Vite',
+      'React Router',
+      'Zustand',
+      'Axios',
+      'Emotion',
+      'Jest & React Testing Library',
+      'Git & GitHub Actions (CI)',
+    ],
+    description:
+      'A web-based administration dashboard built to manage the Scout feature within the Stampt mobile application — covering invitations, Scout accounts, user oversight, stamp moderation, and platform rules.',
+    longDescription: [
+      'Scout Admin Panel is a web-based administration dashboard built to manage the Scout feature within the Stampt mobile application.',
+      'It allows administrators to manage Scout invitations, oversee registered Scouts, monitor user accounts, review location-based stamps, and handle content reports and moderation. The dashboard provides centralized control over Scout-related activities and platform rules, helping administrators maintain a secure, organized, and reliable experience for Stampt users.',
+    ],
+    features: [
+      'Scout invitation management to invite Stampt users to become Scouts',
+      'Scout account management, including active, pending, declined, and removed statuses',
+      'User management for viewing and managing Stampt users',
+      'Stamp management to review, restore, and hide user-submitted location-based stamps',
+      'Reports & Moderation to investigate reported stamps and accounts',
+      'Settings management for Scout invitation rules, content policies, sharing, and messaging',
+      'Admin team management and administrative configuration',
+      'Search, filtering, status tracking, and interactive management tables',
+    ],
+    role: 'React Developer',
+    roleDescription:
+      'Responsible for developing the administrative dashboard, building Scout invitation and management workflows, implementing user and content moderation features, creating reusable UI components, and ensuring responsive layouts, application state management, and reliable functionality through automated testing.',
+    projectType: 'Professional / Company Project',
+    sourceCode: 'Private — Company-owned',
+  },
+  {
+    id: 'foodie-website',
+    isFeatured: true,
+    title: 'Foodie Website — Food Delivery Platform',
+    subtitle: 'Web App · Personal / Portfolio Project',
+    badge: 'WEB APP',
+    category: 'Web App',
+    deviceType: 'web',
+    domain: 'foodie.delivery.dev',
+    imageType: 'video',
+    video: foodieVideo,
+    skills: [
+      'React.js 19',
+      'JavaScript (ES6+)',
+      'Vite',
+      'Material UI (MUI)',
+      'Tailwind CSS 4',
+      'Zustand',
+      'React Router DOM',
+      'Lucide React',
+      'Vitest',
+      'React Testing Library',
+      'Playwright',
+      'Git & GitHub Actions (CI)',
+    ],
+    description:
+      'A modern, responsive food delivery web application with dynamic menu search and filtering, dish details, persistent Zustand + LocalStorage cart, and automated E2E testing.',
+    longDescription: [
+      'Foodie Website is a modern, responsive food delivery web application designed to provide customers with a seamless food browsing and shopping experience.',
+      'It allows users to explore food categories, browse a menu, search and filter dishes, view detailed food information, customize quantities, and manage their shopping cart. The platform provides an intuitive interface with persistent cart functionality, responsive layouts, and a smooth navigation experience.',
+    ],
+    features: [
+      'Responsive homepage with Hero, Services, Categories, Testimonials, and App Promotion sections',
+      'Dynamic food menu with search, category filtering, price range, and rating filters',
+      'Food details pages with descriptions, pricing, ratings, and related dishes',
+      'Interactive shopping cart with add, remove, and quantity management',
+      'Special instructions for individual cart items',
+      'Persistent cart data using Zustand and LocalStorage',
+      'Real-time cart quantity badge in the navigation bar',
+      'Dynamic order summary with subtotal, delivery fee, and grand total',
+      'Empty states and invalid product handling',
+      'Responsive layouts for mobile, tablet, and desktop',
+      'Automated unit, integration, and browser E2E testing',
+      'GitHub Actions CI for automated testing and production build verification',
+    ],
+    role: 'Full Stack Frontend Developer',
+    roleDescription:
+      'Responsible for planning the application architecture, developing reusable React components, implementing responsive UI layouts, building menu search and filtering functionality, integrating Zustand for global cart state management, implementing persistent cart functionality, configuring application routing, and establishing automated testing and CI workflows.',
+    projectType: 'Personal / Portfolio Project',
+  },
+  {
     id: 'whatsapp-ui',
     isFeatured: false,
     title: 'React Native WhatsApp UI',
+    subtitle: 'Mobile App · UI/UX Clone Project',
     badge: 'MOBILE APP',
     category: 'Mobile App',
     deviceType: 'mobile',
@@ -137,11 +253,28 @@ export const ALL_PROJECTS = [
     githubLink: 'https://github.com/noman-ali24/react-native-whatsapp-ui',
     description:
       'A pixel-perfect WhatsApp mobile clone built in React Native featuring searchable chat feeds, full-screen status views, and call history screens.',
+    longDescription: [
+      'React Native WhatsApp UI is a pixel-perfect mobile interface clone replicating the core look, feel, and navigation patterns of WhatsApp.',
+      'It includes searchable chat feeds, full-screen status story views, call history screens, and smooth tab-based navigation.',
+    ],
+    features: [
+      'Searchable chat list and conversation thread screens',
+      'Full-screen status updates and story viewer',
+      'Call history logs with incoming and outgoing indicators',
+      'Multi-screen navigation using React Navigation',
+      'Redux state management for chats and UI state',
+      'Pixel-perfect mobile UI/UX styling',
+    ],
+    role: 'React Native Developer',
+    roleDescription:
+      'Built the complete mobile UI in React Native, structured reusable chat, status, and call components, configured React Navigation flows, and managed application state with Redux.',
+    projectType: 'Personal / Portfolio Project',
   },
   {
     id: 'admin-dashboard',
     isFeatured: false,
     title: 'E-Commerce Admin Dashboard',
+    subtitle: 'Web App · Administrative Portal',
     badge: 'WEB APP',
     category: 'Web App',
     deviceType: 'web',
@@ -153,11 +286,28 @@ export const ALL_PROJECTS = [
     githubLink: 'https://github.com/noman-ali24/E-Commerce-Admin-Dashboard',
     description:
       'An enterprise administrative operations portal for store managers with real-time metric cards, interactive sales charts, and inventory tables.',
+    longDescription: [
+      'E-Commerce Admin Dashboard is an enterprise-style administrative operations portal built for store managers to monitor business performance and manage inventory.',
+      'It provides real-time KPI metric cards, interactive sales analytics charts, order tracking, and structured inventory management tables.',
+    ],
+    features: [
+      'Real-time KPI metric cards for revenue, orders, and customers',
+      'Interactive sales and performance analytics charts',
+      'Product and inventory management tables',
+      'Multi-page navigation powered by React Router',
+      'Responsive dashboard layout built with Material-UI',
+      'REST API integration for store data',
+    ],
+    role: 'React Frontend Developer',
+    roleDescription:
+      'Developed the administrative dashboard interface using React.js and Material-UI, implemented routing, data visualization views, and responsive inventory management tables.',
+    projectType: 'Personal / Portfolio Project',
   },
   {
     id: 'ecommerce-website',
     isFeatured: false,
     title: 'E-Commerce Customer Website',
+    subtitle: 'Web App · Storefront Project',
     badge: 'WEB APP',
     category: 'Web App',
     deviceType: 'web',
@@ -169,11 +319,28 @@ export const ALL_PROJECTS = [
     githubLink: 'https://github.com/noman-ali24/E-Commerce-Website',
     description:
       'A modern responsive storefront with product catalog browsing, instant category filtering, persistent shopping cart, and checkout workflow.',
+    longDescription: [
+      'E-Commerce Customer Website is a modern, responsive online storefront built to deliver a smooth product discovery and purchasing experience.',
+      'Customers can browse the product catalog, filter items by category, manage a persistent shopping cart, and complete the checkout workflow.',
+    ],
+    features: [
+      'Responsive product catalog browsing and product detail views',
+      'Instant category filtering and search',
+      'Persistent shopping cart with quantity controls',
+      'End-to-end checkout workflow',
+      'REST API integration for products and orders',
+      'Clean, responsive UI built with Material-UI and CSS3',
+    ],
+    role: 'React Frontend Developer',
+    roleDescription:
+      'Built the customer-facing storefront in React.js and Material-UI, implemented category filtering, shopping cart state, checkout flow, and responsive layouts across devices.',
+    projectType: 'Personal / Portfolio Project',
   },
   {
     id: 'olx-clone',
     isFeatured: false,
     title: 'OLX Marketplace Clone',
+    subtitle: 'Web App · Classifieds Marketplace',
     badge: 'WEB APP',
     category: 'Web App',
     deviceType: 'web',
@@ -184,11 +351,27 @@ export const ALL_PROJECTS = [
     githubLink: 'https://github.com/noman-ali24/OLX-WEBSITE',
     description:
       'A classifieds marketplace web platform replicating the OLX experience with dynamic category exploration, search navigation, and item cards.',
+    longDescription: [
+      'OLX Marketplace Clone is a classifieds web platform replicating the core browsing and listing discovery experience of OLX.',
+      'Users can explore listings across dynamic categories, search for items, and view structured product cards in a responsive grid layout.',
+    ],
+    features: [
+      'Dynamic category exploration and navigation',
+      'Search functionality for marketplace listings',
+      'Responsive item cards with pricing and location details',
+      'Clean marketplace layout built with Material-UI',
+      'Responsive grid system for desktop and mobile views',
+    ],
+    role: 'React Frontend Developer',
+    roleDescription:
+      'Implemented the marketplace UI in React.js and Material-UI, built reusable listing cards, category navigation, and responsive grid layouts.',
+    projectType: 'Personal / Portfolio Project',
   },
   {
     id: 'calculator-app',
     isFeatured: false,
     title: 'Calculator Web App',
+    subtitle: 'Web App · Utility Tool',
     badge: 'WEB APP',
     category: 'Web App',
     deviceType: 'web',
@@ -199,6 +382,21 @@ export const ALL_PROJECTS = [
     githubLink: 'https://github.com/noman-ali24/calculator-html-css-js',
     description:
       'An interactive digital arithmetic calculator with standard computations, keyboard event listeners, and an ergonomic dark interface.',
+    longDescription: [
+      'Calculator Web App is an interactive digital arithmetic calculator designed with an ergonomic dark interface for quick everyday calculations.',
+      'It supports standard arithmetic operations along with full keyboard event support for seamless desktop usage.',
+    ],
+    features: [
+      'Standard arithmetic operations (addition, subtraction, multiplication, division)',
+      'Full keyboard input and event listener support',
+      'Clear, backspace, and expression evaluation handling',
+      'Ergonomic dark-themed user interface',
+      'Lightweight vanilla HTML5, CSS3, and JavaScript implementation',
+    ],
+    role: 'Frontend Web Developer',
+    roleDescription:
+      'Designed and built the calculator interface using HTML5 and CSS3, and implemented arithmetic logic and keyboard/click DOM event handling in vanilla JavaScript.',
+    projectType: 'Personal / Portfolio Project',
   },
 ];
 
@@ -224,19 +422,25 @@ const metaChipSx = {
 // Details panel shown beside the demo video for projects that define `features`
 const ProjectDetails = ({ project }) => (
   <Box sx={{ textAlign: 'left' }}>
-    <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mb: 2 }}>
-      <Chip icon={<WorkOutlineIcon />} label={project.projectType} size="small" sx={metaChipSx} />
-      <Chip
-        icon={<LockOutlinedIcon />}
-        label={`Source: ${project.sourceCode}`}
-        size="small"
-        sx={{
-          ...metaChipSx,
-          borderColor: 'rgba(167, 139, 250, 0.35)',
-          '& .MuiChip-icon': { color: '#a78bfa', fontSize: '0.95rem' },
-        }}
-      />
-    </Box>
+    {(project.projectType || project.sourceCode) && (
+      <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mb: 2 }}>
+        {project.projectType && (
+          <Chip icon={<WorkOutlineIcon />} label={project.projectType} size="small" sx={metaChipSx} />
+        )}
+        {project.sourceCode && (
+          <Chip
+            icon={<LockOutlinedIcon />}
+            label={`Source: ${project.sourceCode}`}
+            size="small"
+            sx={{
+              ...metaChipSx,
+              borderColor: 'rgba(167, 139, 250, 0.35)',
+              '& .MuiChip-icon': { color: '#a78bfa', fontSize: '0.95rem' },
+            }}
+          />
+        )}
+      </Box>
+    )}
 
     {project.longDescription.map((para, idx) => (
       <Typography
@@ -605,22 +809,42 @@ const Projects = ({ isFullPage = false }) => {
                           <Box sx={{ width: 6, height: 6, borderRadius: '50%', backgroundColor: '#f59e0b' }} />
                           <Box sx={{ width: 6, height: 6, borderRadius: '50%', backgroundColor: '#10b981' }} />
                         </Box>
-                        {/* Web Screenshot with smooth hover zoom */}
-                        <Box
-                          component="img"
-                          src={displayImage}
-                          alt={project.title}
-                          sx={{
-                            width: '100%',
-                            height: '100%',
-                            objectFit: 'cover',
-                            objectPosition: 'top',
-                            transition: 'transform 0.4s ease',
-                            '&:hover': {
-                              transform: 'scale(1.04)',
-                            },
-                          }}
-                        />
+                        {/* Web Screenshot or Video Poster with smooth hover zoom */}
+                        {displayImage ? (
+                          <Box
+                            component="img"
+                            src={displayImage}
+                            alt={project.title}
+                            sx={{
+                              width: '100%',
+                              height: '100%',
+                              objectFit: 'cover',
+                              objectPosition: 'top',
+                              transition: 'transform 0.4s ease',
+                              '&:hover': {
+                                transform: 'scale(1.04)',
+                              },
+                            }}
+                          />
+                        ) : project.video ? (
+                          <Box
+                            component="video"
+                            src={`${project.video}#t=0.5`}
+                            muted
+                            playsInline
+                            preload="metadata"
+                            sx={{
+                              width: '100%',
+                              height: '100%',
+                              objectFit: 'cover',
+                              objectPosition: 'top',
+                              transition: 'transform 0.4s ease',
+                              '&:hover': {
+                                transform: 'scale(1.04)',
+                              },
+                            }}
+                          />
+                        ) : null}
                       </Box>
                     )}
 
@@ -1011,6 +1235,89 @@ const Projects = ({ isFullPage = false }) => {
                   backgroundColor: '#000',
                 }}
               />
+            </Box>
+          ) : selectedImages.length > 0 && activeProject?.features ? (
+            <Box
+              sx={{
+                display: 'grid',
+                gridTemplateColumns: { xs: '1fr', md: 'minmax(0, 0.85fr) minmax(0, 1.15fr)' },
+                gap: { xs: 2.5, md: 3.5 },
+                alignItems: 'start',
+                p: { xs: 0, md: 1 },
+              }}
+            >
+              <Box
+                sx={{
+                  position: { md: 'sticky' },
+                  top: { md: 0 },
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  borderRadius: '16px',
+                  overflow: 'hidden',
+                  backgroundColor: '#000',
+                  border: '1px solid rgba(255, 255, 255, 0.1)',
+                }}
+              >
+                <Box
+                  component="img"
+                  src={selectedImages[currentImageIndex]}
+                  alt={`${activeProject?.title || 'Project'} preview ${currentImageIndex + 1}`}
+                  sx={{
+                    width: '100%',
+                    maxHeight: { xs: '60vh', md: '72vh' },
+                    objectFit: 'contain',
+                    display: 'block',
+                  }}
+                />
+
+                {selectedImages.length > 1 && (
+                  <>
+                    <IconButton
+                      onClick={handlePreviousImage}
+                      aria-label="Previous image"
+                      sx={{
+                        position: 'absolute',
+                        left: 8,
+                        backgroundColor: 'rgba(5, 6, 15, 0.75)',
+                        color: '#ffffff',
+                        '&:hover': { backgroundColor: 'rgba(99, 102, 241, 0.8)' },
+                      }}
+                    >
+                      <ArrowBackIosNewIcon fontSize="small" />
+                    </IconButton>
+                    <IconButton
+                      onClick={handleNextImage}
+                      aria-label="Next image"
+                      sx={{
+                        position: 'absolute',
+                        right: 8,
+                        backgroundColor: 'rgba(5, 6, 15, 0.75)',
+                        color: '#ffffff',
+                        '&:hover': { backgroundColor: 'rgba(99, 102, 241, 0.8)' },
+                      }}
+                    >
+                      <ArrowForwardIosIcon fontSize="small" />
+                    </IconButton>
+                    <Box
+                      sx={{
+                        position: 'absolute',
+                        bottom: 12,
+                        backgroundColor: 'rgba(5, 6, 15, 0.85)',
+                        px: 2,
+                        py: 0.5,
+                        borderRadius: '9999px',
+                        color: '#94a3b8',
+                        fontFamily: "'JetBrains Mono', monospace",
+                        fontSize: '0.8rem',
+                      }}
+                    >
+                      {currentImageIndex + 1} / {selectedImages.length}
+                    </Box>
+                  </>
+                )}
+              </Box>
+              <ProjectDetails project={activeProject} />
             </Box>
           ) : selectedImages.length > 0 ? (
             <Box sx={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
