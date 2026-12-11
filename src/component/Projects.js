@@ -213,6 +213,7 @@ export const ALL_PROJECTS = [
       'Playwright',
       'Git & GitHub Actions (CI)',
     ],
+    githubLink: 'https://github.com/noman-ali24/foodie-website',
     description:
       'A modern, responsive food delivery web application with dynamic menu search and filtering, dish details, persistent Zustand + LocalStorage cart, and automated E2E testing.',
     longDescription: [
