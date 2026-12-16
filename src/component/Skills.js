@@ -6,7 +6,7 @@ const SKILL_GROUPS = [
   {
     title: 'Languages',
     dotColor: '#818cf8',
-    skills: ['JavaScript (ES6+)', 'TypeScript', 'HTML5', 'CSS3'],
+    skills: ['JavaScript (ES6+)', 'TypeScript', 'C#', 'HTML5', 'CSS3'],
   },
   {
     title: 'Frontend & Mobile',
@@ -14,6 +14,7 @@ const SKILL_GROUPS = [
     skills: [
       'React Native (iOS & Android)',
       'React.js',
+      'ASP.NET Web Forms (ASPX)',
       'Redux & Redux Toolkit',
       'Material-UI',
       'Tailwind CSS & Bootstrap',
@@ -25,7 +26,12 @@ const SKILL_GROUPS = [
     skills: [
       'Node.js',
       'Express.js',
+      '.NET Framework',
+      'ADO.NET',
       'MongoDB & Mongoose',
+      'SQL Server',
+      'MySQL',
+      'SQL',
       'REST APIs',
       'Supabase & Firebase',
       'JWT Auth & WebSockets',
@@ -36,6 +42,7 @@ const SKILL_GROUPS = [
     dotColor: '#34d399',
     skills: [
       'Git & GitHub Actions',
+      'Visual Studio',
       'Postman API Testing',
       'Android Studio & Xcode',
       'Responsive UI/UX Architecture',

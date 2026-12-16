@@ -24,12 +24,22 @@ const EXPERIENCES = [
   },
   {
     type: 'Work',
-    role: 'Web & Mobile App Developer',
-    company: 'WGTechsol',
-    period: 'Sep 2025 - Nov 2025',
+    role: '.NET Developer Trainee',
+    company: 'Paperless Technology',
+    period: 'June 2023 - Dec 2024',
     description:
-      'Developed responsive web applications and cross-platform mobile apps. Collaborated closely with the team to design and implement new feature sets, debugged code, and optimized application performance.',
-    skills: ['React.js', 'React Native', 'JavaScript', 'Responsive Web', 'Git & GitHub'],
+      'Worked on web application development using ASP.NET Web Forms and .NET Framework. Gained practical experience in C#, developing web forms, handling server-side functionality, database connectivity, and writing SQL queries. Worked with HTML, CSS, and JavaScript to build and maintain web application interfaces.',
+    skills: [
+      'ASP.NET Web Forms',
+      '.NET Framework',
+      'C#',
+      'ADO.NET',
+      'SQL',
+      'HTML',
+      'CSS',
+      'JavaScript',
+      'Bootstrap',
+    ],
   },
 ];
 
